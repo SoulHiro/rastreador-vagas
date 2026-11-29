@@ -1,0 +1,17 @@
+[project]
+name = "rastreador-vagas"
+version = "0.1.0"
+description = "A command-line tool to track job applications, growing into an AI-assisted job search assistant."
+readme = "README.md"
+authors = [
+    { name = "SoulHiro", email = "contato@victormts.dev" }
+]
+requires-python = ">=3.15"
+dependencies = []
+
+[project.scripts]
+vagas = "rastreador_vagas:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
