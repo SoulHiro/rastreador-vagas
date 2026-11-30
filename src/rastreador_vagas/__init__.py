@@ -1,2 +1,4 @@
-def main() -> None:
-    print("Hello from rastreador-vagas!")
+from .command_line import cli
+
+def main():
+    cli()
