@@ -4,4 +4,4 @@ def cli():
     link = input("Digite o link: ")
     salary = input("Digite o salario: ")
 
-    print(f"[enviada] {company} · {role} · R$ {salary}")
+    print(f"[enviada] {company} · {role} · {"R$" + salary if salary else "salário a combinar"}")
