@@ -11,3 +11,6 @@ wheels/
 
 # Secrets
 .env
+
+# Roteiro de estudos (local, não vai para o GitHub)
+docs/sprints/
